@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #2856a7;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: cursive;
+}
+
+.container{
+    background-color: white;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,.3);
+}
+
+.month{
+    background-color: #f75211;
+    color: white;
+    height: 50px;
+    padding: 10px;
+    font-weight: 900;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.day{
+    color: gray;
+    padding: 10px;
+    font-weight: 600;
+    font-size: 20px;
+}
+.year{
+    padding: 10px;
+    color: gray;
+    font-weight: 600;
+}
+
+.date{
+    font-size: 60px;
+    font-weight: 500;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
